@@ -2,8 +2,12 @@ cff-version: 1.2.0
 title: "Infinitely many composite numbers pass the Baillie-PSW test (Lean 4 formalization)"
 message: "If you use or review this formalization, please cite it as below."
 type: software
+
 authors:
   - family-names: "Ivanov"
     given-names: "Mikhail"
+    orcid: "https://orcid.org/0009-0007-3161-3458"
+    affiliation: "St Petersburg State University"
+
 version: "0.1.0"
 license: MIT
