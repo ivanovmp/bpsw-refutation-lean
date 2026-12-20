@@ -11,3 +11,12 @@ authors:
 
 version: "0.1.0"
 license: MIT
+keywords:
+  - "Baillie-PSW"
+  - "Primality testing"
+  - "Pseudoprimes"
+  - "Number theory"
+  - "Formal verification"
+  - "Lean 4"
+  - "Mathlib"
+  - "Computer-assisted mathematics"
