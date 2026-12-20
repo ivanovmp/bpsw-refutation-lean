@@ -1,0 +1,47 @@
+name = "bpsw"
+version = "0.1.0"
+defaultTargets = ["BPSW", "ProofBranch", "Variants", "RootCheck", "Witness", "Unbounded", "Statements"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "905b95818eb32af7874a58b427f50c1711a5e96c"
+
+[[lean_lib]]
+name = "BPSW"
+srcDir = "formal"
+roots = ["BPSW"]
+globs = ["BPSW.+"]
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "ProofBranch"
+srcDir = "formal"
+roots = ["ProofBranch"]
+globs = ["ProofBranch.+"]
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Variants"
+srcDir = "variants"
+roots = ["Variants"]
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "RootCheck"
+srcDir = "checks"
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Witness"
+srcDir = "checks"
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Unbounded"
+srcDir = "checks"
+moreLeanArgs = ["-s65536"]
+
+[[lean_lib]]
+name = "Statements"
+moreLeanArgs = ["-s65536"]

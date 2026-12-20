@@ -1,0 +1,8 @@
+import Variants.Common
+import Variants.WW_WeakBPSW
+import Variants.SW_StrongMRWeakLucas
+import Variants.WS_WeakFermatStrongLucas
+import Variants.SS_StrongBPSW_MethodA
+import Variants.SS_StrongBPSW_MethodAStar
+import Variants.EnhancedBPSW_BFW2021
+import Variants.AllRefutations

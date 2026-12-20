@@ -1,0 +1,13 @@
+.lake/
+.build/
+__pycache__/
+*.pyc
+.DS_Store
+*.olean
+*.ilean
+*.olean.*
+*.log
+*.aux
+*.pdf
+*.out
+*.zip

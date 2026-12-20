@@ -1,0 +1,9 @@
+BPSW.ComponentDefinitions BPSW.lucasU._unsafe_rec isUnsafe=false isPartial=true
+BPSW.ComponentDefinitions BPSW.lucasV._unsafe_rec isUnsafe=false isPartial=true
+BPSW.SlotRows BPSW.SlotRows.lists._unsafe_rec isUnsafe=false isPartial=true
+BPSW.SlotIndex BPSW.SlotIndex.splitAtFactor._unsafe_rec isUnsafe=false isPartial=true
+BPSW.SlotIndex BPSW.SlotIndex.merge._unsafe_rec isUnsafe=false isPartial=true
+BPSW.MarkNewton BPSW.MarkNewton.c._unsafe_rec isUnsafe=false isPartial=true
+BPSW.MarkLength BPSW.MarkLength.R._unsafe_rec isUnsafe=false isPartial=true
+BPSW.MinorInfluence BPSW.MinorInfluence.Degree._unsafe_rec isUnsafe=false isPartial=true
+skipped 8

@@ -1,0 +1,27 @@
+name: Verify Lean proof
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Record revision and install prerequisites
+        run: |
+          git rev-parse HEAD
+          df -h .
+          sudo apt-get update
+          sudo apt-get install -y git curl ca-certificates python3 build-essential zstd unzip
+      - name: Build from source, audit axioms and replay
+        run: time bash scripts/check.sh
+      - name: Confirm tracked sources and manifest remain unchanged
+        run: git diff --exit-code HEAD --
